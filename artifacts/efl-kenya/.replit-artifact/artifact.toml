@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "EFL Kenya"
+version = "1.0.0"
+id = "artifacts/efl-kenya"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22789
+
+[services.development]
+run = "pnpm --filter @workspace/efl-kenya run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/efl-kenya", "run", "build" ]
+publicDir = "artifacts/efl-kenya/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22789"
+BASE_PATH = "/"

@@ -1,0 +1,190 @@
+I have multiple versions of the same eFootball league platform project.
+
+Your task is NOT to create a new project from scratch.
+
+Your task is to audit, merge, deduplicate, complete, and finalize all uploaded project files into ONE production-ready application.
+
+OBJECTIVE
+
+Create a single final project called:
+
+EFL Kenya (eFootball League Kenya)
+
+REQUIREMENTS
+
+1. Analyze all uploaded folders and files.
+2. Identify duplicate files.
+3. Identify conflicting implementations.
+4. Keep the best version of each feature.
+5. Merge all missing functionality.
+6. Remove duplicate code.
+7. Remove unused files.
+8. Remove broken imports.
+9. Fix all TypeScript errors.
+10. Fix all build errors.
+11. Fix all Firebase integration issues.
+12. Produce ONE clean final codebase.
+
+FEATURES THAT MUST EXIST IN FINAL PROJECT
+
+AUTHENTICATION
+
+* Sign up
+* Login
+* Forgot password
+* Email verification
+* Change password
+* Account management
+
+PLAYER SYSTEM
+
+* Player profile
+* Team name
+* Team logo
+* Profile picture
+* Statistics
+
+LEAGUE SYSTEM
+
+* Season management
+* League table
+* Standings
+* Fixtures
+* Match history
+
+FIXTURE ENGINE
+
+* Automatic fixture generation
+* No duplicate fixtures
+* No duplicate pairings
+* No self matches
+* Round robin scheduling
+
+LATE JOINING
+
+When a player joins after season start:
+
+* Automatically generate fixtures against every active team
+* Do not create duplicates
+* Preserve completed fixtures
+* Update standings correctly
+
+MATCH RESULTS
+
+Players submit:
+
+* Goals scored
+* Goals conceded
+* Screenshot proof
+
+Validation:
+
+* If both reports match → auto approve
+* If mismatch → dispute workflow
+
+DISPUTE SYSTEM
+
+* Match disputes
+* Screenshot review
+* Admin resolution
+
+AUTO FORFEIT
+
+* Missed matches
+* Admin review
+* Automatic 3-0 victory assignment
+
+PAYMENTS
+
+* 100 KES entry fee
+* Payment verification
+* Prize pool calculation
+
+PRIZE DISTRIBUTION
+
+1st Place = 50%
+2nd Place = 30%
+3rd Place = 20%
+
+Display:
+
+* Total collected
+* Current pool
+* Projected winnings
+
+ADMIN DASHBOARD
+
+Admins can:
+
+* Add teams
+* Remove teams
+* Add players
+* Remove players
+* Suspend players
+* Ban players
+* Verify payments
+* Generate fixtures
+* Resolve disputes
+* Manage seasons
+* Manage tournaments
+
+LEADERBOARDS
+
+* Top scorer
+* Most wins
+* Best defense
+* Highest win streak
+
+SETTINGS
+
+* Edit profile
+* Change password
+* Privacy page
+* Terms page
+* Delete account
+* Notification preferences
+
+DESIGN
+
+* Mobile responsive
+* Professional football league appearance
+* Dark mode
+* Light mode
+
+FIREBASE
+
+Generate:
+
+* Firestore schema
+* Security rules
+* Indexes
+* Storage rules
+
+QUALITY ASSURANCE
+
+Before completion:
+
+* Run build verification
+* Run type checking
+* Verify Firebase integration
+* Verify fixture generation
+* Verify standings calculations
+* Verify payment calculations
+* Verify no duplicate fixtures
+* Verify no duplicate imports
+* Verify deployment readiness
+
+FINAL DELIVERABLE
+
+Provide:
+
+1. One clean project folder.
+2. One package.json.
+3. One Firebase configuration.
+4. One Firestore schema.
+5. One Firestore rules file.
+6. One deployment-ready application.
+
+DO NOT stop after merging.
+
+Continue auditing and fixing until the project is production-ready, deployment-ready, and free of build errors.
